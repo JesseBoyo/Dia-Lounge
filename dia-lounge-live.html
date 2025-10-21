@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dia-Lounge — Healthy Living, Sweet Balance</title>
+  <meta name="description" content="Dia-Lounge — diabetic-friendly restaurant. Healthy Living, Sweet Balance." />
+  <style>
+    :root{--deep-red:#C1272D;--blue-gray:#004E89;--soft-gray:#F6F6F6;--text:#222;--muted:#616161;--max-width:1100px;}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif; color:var(--text); background:white}
+    .wrap{max-width:1100px;margin:0 auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px}
+    .brand h1{font-family:'Edwardian Script', 'Great Vibes', cursive;color:var(--deep-red);font-size:28px;margin-left:10px}
+    nav ul{display:flex;gap:18px;list-style:none}
+    .cta{background:var(--deep-red);color:#fff;padding:8px 12px;border-radius:8px;font-weight:700}
+
+    .hero{position:relative;height:420px;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+    .hero .bg{position:absolute;left:0;top:0;width:100%;height:100%;background-size:cover;background-position:center;filter:brightness(0.95);}
+    .hero .overlay{position:absolute;left:0;top:0;width:100%;height:100%;background:linear-gradient(rgba(255,255,255,0.5), rgba(255,255,255,0.9));}
+    .hero-content{position:relative;z-index:2;max-width:900px;padding:20px}
+    .heart{width:140px;height:140px;margin:0 auto 12px auto;opacity:0;transform:translateY(6px);animation:fadeIn 2s forwards;}
+    .hero h2{color:var(--blue-gray);font-size:28px;margin-bottom:8px;opacity:0;animation:fadeIn 2.2s forwards}
+    .tag{color:var(--muted);max-width:760px;margin:0 auto 12px;opacity:0;animation:fadeIn 2.4s forwards}
+
+    @keyframes fadeIn{to{opacity:1;transform:translateY(0)}}
+
+    section{padding:30px 20px;border-top:1px solid #eee}
+    .menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+    .menu-card{background:#fff;padding:14px;border-radius:10px;border:1px solid #eee;display:flex;gap:10px;align-items:center}
+    .menu-card img{width:92px;height:72px;object-fit:cover;border-radius:8px}
+    .menu-card h4{margin:0;font-size:16px}
+    .about{display:flex;gap:18px;align-items:center}
+    .contact-card{background:var(--soft-gray);padding:14px;border-radius:10px}
+    footer{padding:18px;text-align:center;color:var(--muted);font-size:13px}
+    .socials a{display:inline-block;margin:0 8px;font-weight:700;padding:6px 8px;border-radius:6px}
+
+    @media(max-width:700px){.hero{height:380px} .brand h1{font-size:22px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div style="display:flex;align-items:center">
+        <div style="width:56px;height:56px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(0,0,0,0.06)">
+          <img src="dia-lounge-banner.png" alt="logo" style="width:44px;height:44px;object-fit:contain">
+        </div>
+        <h1 class="brand" style="margin-left:12px">Dia-Lounge</h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="cta" href="#reserve">Reserve</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="bg" style="background-image:url('dia-lounge-banner.png')"></div>
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <div class="heart" aria-hidden="true">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%">
+            <path d="M60 98s-22-18-34-30A22 22 0 1 1 60 38a22 22 0 1 1 34 30C82 80 60 98 60 98z" fill="#C1272D" />
+          </svg>
+        </div>
+        <h2>Turning vision into strategy — and strategy into results.</h2>
+        <p class="tag"><em>Healthy Living, Sweet Balance.</em></p>
+      </div>
+    </main>
+
+    <section id="menu">
+      <h3 style="color:var(--blue-gray)">Menu — Healthy & Delicious</h3>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" alt="Salad">
+          <div><h4>Diabetic Garden Salad <span style="color:var(--deep-red);float:right">$6.50</span></h4><p style="color:var(--muted)">Mixed greens, cherry tomatoes, cucumber, avocado, and a lemon-herb vinaigrette.</p></div>
+        </div>
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1547592166-5b64b5d98f0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" alt="Chicken">
+          <div><h4>Grilled Chicken with Quinoa <span style="color:var(--deep-red);float:right">$10.00</span></h4><p style="color:var(--muted)">Served with seasonal vegetables and a light citrus sauce.</p></div>
+        </div>
+        <div class="menu-card">
+          <img src="https://images.unsplash.com/photo-1512058564366-c9e3df1f5b3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=60" alt="Bowl">
+          <div><h4>Sweet Potato & Veggie Bowl <span style="color:var(--deep-red);float:right">$9.50</span></h4><p style="color:var(--muted)">Roasted sweet potato, kale, chickpeas, and tahini dressing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h3 style="color:var(--blue-gray)">About Dia-Lounge</h3>
+      <div class="about">
+        <div style="flex:1">
+          <p style="color:var(--muted)">Dia-Lounge was founded to fill a simple need: tasty meals that respect the nutritional needs of people living with diabetes. Our menu is designed with care by nutrition-minded chefs and tested for flavor and balance.</p>
+          <p style="margin-top:12px;color:var(--muted)"><strong>Founded and led by Jesse Boyo</strong> — a passionate advocate for diabetic-friendly dining and healthy living.</p>
+        </div>
+        <div style="width:320px">
+          <div class="contact-card">
+            <strong>Visit Us</strong>
+            <p style="margin-top:8px;color:var(--muted)">Douala, Cameroon<br/>Open: Mon–Sat 8am–9pm</p>
+            <p style="margin-top:6px;color:var(--muted)">📞 +237 670 16 02 92</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3 style="color:var(--blue-gray)">Contact & Reservations</h3>
+      <div style="display:grid;grid-template-columns:1fr;gap:16px">
+        <div class="contact-card">
+          <form id="contactForm" onsubmit="event.preventDefault();alert('Thanks! Your message was sent (demo).');" style="display:flex;flex-direction:column;gap:10px">
+            <input placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6" required />
+            <input placeholder="Email" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6" required />
+            <textarea placeholder="Message" style="padding:10px;border-radius:8px;border:1px solid #e6e6e6;min-height:90px" required></textarea>
+            <button class="cta" style="align-self:flex-start">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="margin-bottom:8px">
+        <a class="socials" href="https://instagram.com" style="background:#C1272D;color:#fff">IG</a>
+        <a class="socials" href="https://facebook.com" style="background:#004E89;color:#fff">FB</a>
+        <a class="socials" href="https://linkedin.com/in/jesseboyo" style="background:#C1272D;color:#fff">IN</a>
+      </div>
+      <p>© 2025 Dia-Lounge • Healthy Living, Sweet Balance.</p>
+    </footer>
+  </div>
+</body>
+</html>
