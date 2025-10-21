@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dia-Lounge — Healthy Living, Sweet Balance</title>
+  <style>
+    :root {
+      --deep-red: #C1272D;
+      --blue-gray: #004E89;
+      --text: #222;
+      --muted: #666;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', Arial, sans-serif;
+      background: white;
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* Splash screen */
+    #splash {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      z-index: 1000;
+      animation: fadeOut 1s ease forwards;
+      animation-delay: 3s;
+    }
+    #splash h1 {
+      font-family: 'Edwardian Script', 'Great Vibes', cursive;
+      font-size: 48px;
+      color: var(--deep-red);
+      margin-bottom: 10px;
+    }
+    #splash p {
+      font-size: 18px;
+      color: var(--blue-gray);
+    }
+    @keyframes fadeOut {
+      to { opacity: 0; visibility: hidden; }
+    }
+
+    /* Hero section */
+    .hero {
+      position: relative;
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero img {
+      width: 100%;
+      max-height: 420px;
+      object-fit: cover;
+      filter: brightness(0.95);
+    }
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: var(--blue-gray);
+      text-align: center;
+    }
+    .hero-content h2 {
+      font-family: 'Edwardian Script', 'Great Vibes', cursive;
+      color: var(--deep-red);
+      font-size: 42px;
+      margin-bottom: 6px;
+    }
+    .hero-content p {
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid #eee;
+    }
+
+    @media (max-width: 700px) {
+      #splash h1 { font-size: 36px; }
+      .hero-content h2 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Splash screen -->
+  <div id="splash">
+    <h1>Dia-Lounge — Coming Soon</h1>
+    <p>Healthy Living, Sweet Balance</p>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <img src="dia-lounge-banner.png" alt="Dia-Lounge Banner" />
+    <div class="hero-content">
+      <h2>Dia-Lounge</h2>
+      <p>Healthy Living, Sweet Balance</p>
+    </div>
+  </div>
+
+  <section id="about">
+    <h3 style="color:var(--blue-gray)">About Us</h3>
+    <p style="color:var(--muted); margin-top:10px;">
+      Dia-Lounge is a diabetic-friendly restaurant founded by <strong>Jesse Boyo</strong> in Douala, Cameroon.
+      Our mission is simple: to serve meals that care for your health as much as your taste buds.
+      With a focus on balance, warmth, and wellness, we create food that loves you back.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Dia-Lounge • Healthy Living, Sweet Balance.
+  </footer>
+
+</body>
+</html>
